@@ -1,0 +1,15 @@
+.container-about{
+  display: flex;
+  height: 100px;
+  justify-content: center;
+  align-items: center;
+}
+
+.h2{
+  border: 2px;
+  margin: 5px;
+  display: flex;
+  height: 100px;
+  justify-content: center;
+  align-items: center;
+}
